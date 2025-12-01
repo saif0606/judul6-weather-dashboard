@@ -1,0 +1,26 @@
+:root{
+  --bg:#f6f7f9;
+  --card:#ffffff;
+  --text:#222;
+  --muted:#6c757d;
+}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+}
+.card{
+  background:var(--card);
+}
+#suggestList{max-height:220px;overflow:auto;z-index:50;}
+.suggestion-item{cursor:pointer;}
+.forecast-card{background:rgba(0,0,0,0.03);border-radius:8px;padding:8px;text-align:center;}
+.toggle-fav{cursor:pointer}
+.dark{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --text:#e6eef8;
+  --muted:#9aa7bf;
+}
+.small-muted{font-size:0.85rem;color:var(--muted)}
+.icon-large{width:96px;height:96px}
